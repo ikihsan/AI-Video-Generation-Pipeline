@@ -1,0 +1,408 @@
+{
+  "metadata": {
+    "title": "AI Revolution: The Future of Technology",
+    "duration_target_seconds": 180,
+    "style_preset": "tech_product",
+    "author": "Video Pipeline",
+    "version": "1.0",
+    "created_at": "2024-01-15T10:00:00Z"
+  },
+  "global_settings": {
+    "aspect_ratio": "16:9",
+    "color_grade": "modern_tech",
+    "pacing": "medium",
+    "music_style": "electronic_ambient"
+  },
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "AI Assistant",
+      "description": "Futuristic holographic AI interface",
+      "appearance": "glowing blue holographic figure, geometric patterns, ethereal presence",
+      "reference_image": null
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "title": "Opening - The Digital Dawn",
+      "duration_seconds": 30,
+      "location": "Abstract digital space",
+      "time_of_day": "n/a",
+      "mood": "mysterious, anticipation",
+      "narration": "In a world transformed by artificial intelligence, we stand at the threshold of a new era.",
+      "shots": [
+        {
+          "shot_id": "001_001",
+          "duration_seconds": 5,
+          "description": "Abstract particles forming and dissolving in a vast digital void",
+          "visual_elements": ["particles", "void", "light rays"],
+          "camera_motion": "dolly_in",
+          "emotional_tone": "mysterious",
+          "shot_type": "establishing",
+          "model_override": null,
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "001_002",
+          "duration_seconds": 6,
+          "description": "Neural network visualization with glowing nodes connecting across the frame",
+          "visual_elements": ["neural network", "nodes", "connections", "glow"],
+          "camera_motion": "orbit",
+          "emotional_tone": "wonder",
+          "shot_type": "detail",
+          "model_override": "hunyuan",
+          "reference_frame": null,
+          "seed": 12345
+        },
+        {
+          "shot_id": "001_003",
+          "duration_seconds": 5,
+          "description": "Binary code rain transforming into meaningful symbols",
+          "visual_elements": ["binary code", "transformation", "symbols"],
+          "camera_motion": "tilt_down",
+          "emotional_tone": "transformation",
+          "shot_type": "transition",
+          "model_override": null,
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "001_004",
+          "duration_seconds": 7,
+          "description": "Emergence of the AI assistant hologram from the digital particles",
+          "visual_elements": ["hologram", "AI figure", "emergence", "blue glow"],
+          "camera_motion": "crane_up",
+          "emotional_tone": "revelation",
+          "shot_type": "character_intro",
+          "model_override": "mochi_1",
+          "reference_frame": null,
+          "seed": 67890
+        },
+        {
+          "shot_id": "001_005",
+          "duration_seconds": 7,
+          "description": "AI assistant gesturing towards floating data visualizations",
+          "visual_elements": ["AI figure", "data viz", "gestures", "holographic UI"],
+          "camera_motion": "tracking",
+          "emotional_tone": "confident",
+          "shot_type": "action",
+          "model_override": null,
+          "reference_frame": "001_004",
+          "seed": 67890
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_002",
+      "title": "The Present - Technology Today",
+      "duration_seconds": 45,
+      "location": "Modern tech environments",
+      "time_of_day": "day",
+      "mood": "energetic, innovative",
+      "narration": "Today, AI powers everything from our smartphones to our cities. Machine learning algorithms predict our needs before we know them ourselves.",
+      "shots": [
+        {
+          "shot_id": "002_001",
+          "duration_seconds": 6,
+          "description": "Sleek smartphone with AI interface, notifications appearing",
+          "visual_elements": ["smartphone", "AI UI", "notifications", "modern"],
+          "camera_motion": "orbit",
+          "emotional_tone": "modern",
+          "shot_type": "product",
+          "model_override": "ltx_video",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "002_002",
+          "duration_seconds": 8,
+          "description": "Smart city aerial view with data overlays showing traffic flow and energy usage",
+          "visual_elements": ["aerial city", "data overlay", "traffic", "futuristic"],
+          "camera_motion": "crane_down",
+          "emotional_tone": "impressive",
+          "shot_type": "establishing",
+          "model_override": "cogvideox",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "002_003",
+          "duration_seconds": 6,
+          "description": "Person interacting with transparent holographic display, swiping through data",
+          "visual_elements": ["person", "holographic display", "interaction", "futuristic office"],
+          "camera_motion": "tracking",
+          "emotional_tone": "engaged",
+          "shot_type": "action",
+          "model_override": "mochi_1",
+          "reference_frame": null,
+          "seed": 11111
+        },
+        {
+          "shot_id": "002_004",
+          "duration_seconds": 7,
+          "description": "Robotic arm in manufacturing facility assembling electronics with precision",
+          "visual_elements": ["robot arm", "manufacturing", "electronics", "precision"],
+          "camera_motion": "dolly_in",
+          "emotional_tone": "precise",
+          "shot_type": "detail",
+          "model_override": null,
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "002_005",
+          "duration_seconds": 5,
+          "description": "Medical AI analyzing brain scans with highlighted regions",
+          "visual_elements": ["medical imaging", "brain scan", "AI analysis", "highlights"],
+          "camera_motion": "static",
+          "emotional_tone": "clinical",
+          "shot_type": "detail",
+          "model_override": "hunyuan",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "002_006",
+          "duration_seconds": 6,
+          "description": "Autonomous vehicle navigating city streets with sensor visualization",
+          "visual_elements": ["self-driving car", "sensors", "city", "navigation"],
+          "camera_motion": "tracking",
+          "emotional_tone": "futuristic",
+          "shot_type": "action",
+          "model_override": "cogvideox",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "002_007",
+          "duration_seconds": 7,
+          "description": "Data center with rows of servers, LED lights blinking in patterns",
+          "visual_elements": ["data center", "servers", "LED lights", "technology"],
+          "camera_motion": "dolly_out",
+          "emotional_tone": "powerful",
+          "shot_type": "establishing",
+          "model_override": null,
+          "reference_frame": null,
+          "seed": null
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "title": "The Future - What's Next",
+      "duration_seconds": 50,
+      "location": "Futuristic environments",
+      "time_of_day": "various",
+      "mood": "hopeful, exciting",
+      "narration": "The future holds limitless possibilities. Quantum computing will unlock problems we thought unsolvable. AI will become our partner in creativity and discovery.",
+      "shots": [
+        {
+          "shot_id": "003_001",
+          "duration_seconds": 7,
+          "description": "Quantum computer core with swirling quantum states visualized as light",
+          "visual_elements": ["quantum computer", "quantum states", "light effects", "futuristic"],
+          "camera_motion": "orbit",
+          "emotional_tone": "awe",
+          "shot_type": "hero",
+          "model_override": "mochi_1",
+          "reference_frame": null,
+          "seed": 22222
+        },
+        {
+          "shot_id": "003_002",
+          "duration_seconds": 6,
+          "description": "Human and AI collaborating on holographic 3D model design",
+          "visual_elements": ["collaboration", "hologram", "3D design", "partnership"],
+          "camera_motion": "tracking",
+          "emotional_tone": "collaborative",
+          "shot_type": "action",
+          "model_override": null,
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "003_003",
+          "duration_seconds": 8,
+          "description": "Space station interior with AI systems managing life support displays",
+          "visual_elements": ["space station", "AI displays", "life support", "zero gravity"],
+          "camera_motion": "handheld",
+          "emotional_tone": "wonder",
+          "shot_type": "establishing",
+          "model_override": "cogvideox",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "003_004",
+          "duration_seconds": 6,
+          "description": "Neural interface headset glowing as thoughts become visual projections",
+          "visual_elements": ["neural interface", "thought visualization", "glow", "technology"],
+          "camera_motion": "dolly_in",
+          "emotional_tone": "transformative",
+          "shot_type": "product",
+          "model_override": "hunyuan",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "003_005",
+          "duration_seconds": 7,
+          "description": "Sustainable city of the future with clean energy and green spaces integrated with technology",
+          "visual_elements": ["future city", "green energy", "sustainable", "utopia"],
+          "camera_motion": "crane_up",
+          "emotional_tone": "hopeful",
+          "shot_type": "establishing",
+          "model_override": null,
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "003_006",
+          "duration_seconds": 5,
+          "description": "Child learning with AI tutor, interactive educational holograms",
+          "visual_elements": ["child", "AI tutor", "education", "holograms", "learning"],
+          "camera_motion": "static",
+          "emotional_tone": "nurturing",
+          "shot_type": "emotional",
+          "model_override": "mochi_1",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "003_007",
+          "duration_seconds": 6,
+          "description": "DNA helix being modified by AI-guided nanobots",
+          "visual_elements": ["DNA", "nanobots", "modification", "medical", "microscopic"],
+          "camera_motion": "orbit",
+          "emotional_tone": "scientific",
+          "shot_type": "detail",
+          "model_override": "hunyuan",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "003_008",
+          "duration_seconds": 5,
+          "description": "Global network visualization showing AI connections across Earth",
+          "visual_elements": ["Earth", "network", "connections", "global", "data flow"],
+          "camera_motion": "zoom_out",
+          "emotional_tone": "connected",
+          "shot_type": "establishing",
+          "model_override": null,
+          "reference_frame": null,
+          "seed": null
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "title": "Closing - The Journey Begins",
+      "duration_seconds": 55,
+      "location": "Abstract and symbolic",
+      "time_of_day": "dawn",
+      "mood": "inspiring, call to action",
+      "narration": "The AI revolution isn't coming. It's already here. And together, we will shape what comes next. The future is not written in code alone—it's written by us.",
+      "shots": [
+        {
+          "shot_id": "004_001",
+          "duration_seconds": 6,
+          "description": "Sunrise over digital landscape, light spreading across virtual terrain",
+          "visual_elements": ["sunrise", "digital landscape", "light", "dawn"],
+          "camera_motion": "pan_right",
+          "emotional_tone": "hopeful",
+          "shot_type": "establishing",
+          "model_override": "cogvideox",
+          "reference_frame": null,
+          "seed": 33333
+        },
+        {
+          "shot_id": "004_002",
+          "duration_seconds": 7,
+          "description": "Diverse group of people looking up at holographic future vision together",
+          "visual_elements": ["diverse people", "hologram", "looking up", "unity"],
+          "camera_motion": "crane_up",
+          "emotional_tone": "unified",
+          "shot_type": "emotional",
+          "model_override": "mochi_1",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "004_003",
+          "duration_seconds": 5,
+          "description": "Hand reaching out to touch holographic interface, ripples of light",
+          "visual_elements": ["hand", "hologram", "touch", "light ripples"],
+          "camera_motion": "dolly_in",
+          "emotional_tone": "connection",
+          "shot_type": "detail",
+          "model_override": null,
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "004_004",
+          "duration_seconds": 8,
+          "description": "AI assistant and human figure standing together, facing the horizon",
+          "visual_elements": ["AI figure", "human", "horizon", "partnership", "silhouette"],
+          "camera_motion": "zoom_out",
+          "emotional_tone": "partnership",
+          "shot_type": "hero",
+          "model_override": "mochi_1",
+          "reference_frame": "001_004",
+          "seed": 67890
+        },
+        {
+          "shot_id": "004_005",
+          "duration_seconds": 6,
+          "description": "Abstract flow of ideas transforming into reality, colors merging",
+          "visual_elements": ["abstract", "ideas", "transformation", "colors"],
+          "camera_motion": "static",
+          "emotional_tone": "transcendent",
+          "shot_type": "transition",
+          "model_override": "hunyuan",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "004_006",
+          "duration_seconds": 7,
+          "description": "Logo formation from particles, company branding reveal",
+          "visual_elements": ["logo", "particles", "formation", "branding"],
+          "camera_motion": "static",
+          "emotional_tone": "professional",
+          "shot_type": "branding",
+          "model_override": "text2video_zero",
+          "reference_frame": null,
+          "seed": 44444,
+          "reference_image": "assets/logo.png"
+        },
+        {
+          "shot_id": "004_007",
+          "duration_seconds": 5,
+          "description": "Final frame with tagline appearing in elegant typography",
+          "visual_elements": ["typography", "tagline", "minimal", "professional"],
+          "camera_motion": "static",
+          "emotional_tone": "conclusive",
+          "shot_type": "end_card",
+          "model_override": "text2video_zero",
+          "reference_frame": null,
+          "seed": null
+        },
+        {
+          "shot_id": "004_008",
+          "duration_seconds": 11,
+          "description": "Fade to black with subtle particle effects dissipating",
+          "visual_elements": ["fade", "particles", "dissipation", "ending"],
+          "camera_motion": "static",
+          "emotional_tone": "reflective",
+          "shot_type": "outro",
+          "model_override": "ltx_video",
+          "reference_frame": null,
+          "seed": null
+        }
+      ]
+    }
+  ]
+}

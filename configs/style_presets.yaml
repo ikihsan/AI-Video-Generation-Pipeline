@@ -1,0 +1,139 @@
+# Style Presets for Visual Consistency
+# These can be applied to entire projects or individual shots
+
+presets:
+  cinematic_drama:
+    description: "High contrast cinematic look with dramatic lighting"
+    global_tokens: "cinematic, dramatic lighting, film grain, anamorphic lens, shallow depth of field"
+    color_palette:
+      primary: "#1a1a2e"
+      secondary: "#16213e"
+      accent: "#e94560"
+    lighting: "dramatic"
+    aspect_ratio: "2.39:1"
+    preferred_models:
+      - mochi_1
+      - cogvideox
+    
+  documentary:
+    description: "Natural, realistic documentary style"
+    global_tokens: "documentary style, natural lighting, handheld camera, authentic, real"
+    color_palette:
+      primary: "#f5f5f5"
+      secondary: "#333333"
+      accent: "#ff6b6b"
+    lighting: "natural"
+    aspect_ratio: "16:9"
+    preferred_models:
+      - cogvideox
+      - mochi_1
+      
+  tech_product:
+    description: "Clean, modern tech product showcase"
+    global_tokens: "clean, minimal, modern, product showcase, studio lighting, white background"
+    color_palette:
+      primary: "#ffffff"
+      secondary: "#f0f0f0"
+      accent: "#007aff"
+    lighting: "studio"
+    aspect_ratio: "16:9"
+    preferred_models:
+      - hunyuan
+      - ltx_video
+      
+  motion_graphics:
+    description: "Bold, animated motion graphics style"
+    global_tokens: "motion graphics, animated, bold colors, geometric shapes, dynamic"
+    color_palette:
+      primary: "#000000"
+      secondary: "#ffffff"
+      accent: "#ff00ff"
+    lighting: "flat"
+    aspect_ratio: "16:9"
+    preferred_models:
+      - hunyuan
+      - text2video_zero
+      
+  sci_fi:
+    description: "Futuristic science fiction aesthetic"
+    global_tokens: "sci-fi, futuristic, neon lights, cyberpunk, holographic"
+    color_palette:
+      primary: "#0d0d0d"
+      secondary: "#1a1a2e"
+      accent: "#00ffff"
+    lighting: "neon"
+    aspect_ratio: "2.39:1"
+    preferred_models:
+      - mochi_1
+      - hunyuan
+      
+  nature:
+    description: "Beautiful nature and landscape footage"
+    global_tokens: "nature, landscape, beautiful scenery, national geographic style, epic"
+    color_palette:
+      primary: "#1b4332"
+      secondary: "#2d6a4f"
+      accent: "#95d5b2"
+    lighting: "golden_hour"
+    aspect_ratio: "16:9"
+    preferred_models:
+      - cogvideox
+      - mochi_1
+      
+  corporate:
+    description: "Professional corporate video style"
+    global_tokens: "professional, corporate, business, clean, modern office"
+    color_palette:
+      primary: "#1e3a5f"
+      secondary: "#3d5a80"
+      accent: "#ee6c4d"
+    lighting: "soft"
+    aspect_ratio: "16:9"
+    preferred_models:
+      - ltx_video
+      - cogvideox
+      
+  anime:
+    description: "Japanese anime inspired style"
+    global_tokens: "anime style, japanese animation, cel shaded, vibrant colors"
+    color_palette:
+      primary: "#ffd6e0"
+      secondary: "#c9e4de"
+      accent: "#ff6b6b"
+    lighting: "soft"
+    aspect_ratio: "16:9"
+    preferred_models:
+      - hunyuan
+      - text2video_zero
+
+# Character templates for consistency
+characters:
+  template:
+    name: ""
+    description: ""
+    appearance_tokens: ""
+    clothing_tokens: ""
+    reference_image: null
+    face_embedding: null
+    
+# Scene templates
+scenes:
+  office:
+    tokens: "modern office interior, glass walls, natural light, minimalist furniture"
+    lighting: "soft"
+    
+  outdoor_city:
+    tokens: "urban cityscape, modern architecture, busy streets"
+    lighting: "natural"
+    
+  studio:
+    tokens: "professional studio, seamless background, controlled lighting"
+    lighting: "studio"
+    
+  nature_forest:
+    tokens: "lush forest, sunlight filtering through trees, natural environment"
+    lighting: "natural"
+    
+  tech_lab:
+    tokens: "high-tech laboratory, computer screens, futuristic equipment"
+    lighting: "neon"

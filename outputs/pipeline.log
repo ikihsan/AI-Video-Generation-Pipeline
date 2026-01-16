@@ -1,0 +1,14 @@
+2026-01-16 13:47:44,895 - video_pipeline - INFO - Checking system requirements...
+2026-01-16 13:47:46,023 - video_pipeline - ERROR - ERROR: FFmpeg not found in PATH. Install FFmpeg and ensure it's in your PATH.
+2026-01-16 13:47:46,023 - video_pipeline - WARNING - WARNING: ffprobe not found. Some video analysis features may not work.
+2026-01-16 13:47:46,024 - video_pipeline - ERROR - ERROR: PyTorch not installed. Run: pip install torch
+2026-01-16 13:47:46,024 - video_pipeline - ERROR - ERROR: Missing packages: diffusers, transformers
+2026-01-16 13:47:46,024 - video_pipeline - INFO -        Run: pip install diffusers transformers
+2026-01-16 13:47:46,024 - video_pipeline - ERROR - System requirements not met. Please fix the errors above.
+2026-01-16 13:49:02,408 - video_pipeline - INFO - Checking system requirements...
+2026-01-16 13:49:02,503 - video_pipeline - ERROR - ERROR: FFmpeg not found in PATH. Install FFmpeg and ensure it's in your PATH.
+2026-01-16 13:49:02,504 - video_pipeline - WARNING - WARNING: ffprobe not found. Some video analysis features may not work.
+2026-01-16 13:49:02,504 - video_pipeline - ERROR - ERROR: PyTorch not installed. Run: pip install torch
+2026-01-16 13:49:02,504 - video_pipeline - ERROR - ERROR: Missing packages: diffusers, transformers
+2026-01-16 13:49:02,504 - video_pipeline - INFO -        Run: pip install diffusers transformers
+2026-01-16 13:49:02,504 - video_pipeline - INFO - Using lightweight preview mode (some dependencies missing)

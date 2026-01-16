@@ -1,0 +1,275 @@
+# Video Pipeline Configuration
+# All parameters are adjustable - no hardcoded values
+
+project:
+  name: "video_project"
+  output_dir: "./outputs"
+  temp_dir: "./outputs/temp"
+  log_level: "INFO"
+  resume_on_failure: true
+  deterministic: true
+  random_seed: 42
+
+video:
+  target_resolution:
+    width: 1920
+    height: 1080
+  target_fps: 24
+  output_format: "mp4"
+  codec: "libx264"
+  crf: 18  # Quality (0-51, lower is better)
+  preset: "slow"  # Encoding speed vs compression
+  audio_codec: "aac"
+  audio_bitrate: "192k"
+
+models:
+  mochi_1:
+    enabled: true
+    backend: "diffusers"
+    model_id: "genmo/mochi-1-preview"
+    default_steps: 64
+    default_guidance: 4.5
+    max_frames: 84  # ~3.5 seconds at 24fps
+    strengths:
+      - "cinematic_realism"
+      - "short_shots"
+      - "character_closeups"
+      - "dramatic_lighting"
+    resolution:
+      width: 848
+      height: 480
+    fps: 24
+    vram_required_gb: 24
+    
+  cogvideox:
+    enabled: true
+    backend: "diffusers"
+    model_id: "THUDM/CogVideoX-5b"
+    default_steps: 50
+    default_guidance: 6.0
+    max_frames: 49  # 6 seconds at 8fps, interpolated to 24fps
+    strengths:
+      - "continuous_shots"
+      - "smooth_motion"
+      - "scene_transitions"
+      - "wide_shots"
+    resolution:
+      width: 720
+      height: 480
+    fps: 8  # Native, will be interpolated
+    vram_required_gb: 20
+    
+  hunyuan:
+    enabled: true
+    backend: "diffusers"
+    model_id: "tencent/HunyuanVideo"
+    default_steps: 50
+    default_guidance: 7.0
+    max_frames: 45
+    strengths:
+      - "stylized"
+      - "ui_animation"
+      - "abstract"
+      - "artistic"
+      - "motion_graphics"
+    resolution:
+      width: 960
+      height: 544
+    fps: 24
+    vram_required_gb: 24
+    
+  ltx_video:
+    enabled: true
+    backend: "diffusers"
+    model_id: "Lightricks/LTX-Video"
+    default_steps: 40
+    default_guidance: 7.5
+    max_frames: 121  # 5 seconds at 24fps
+    strengths:
+      - "lightweight"
+      - "filler_shots"
+      - "transitions"
+      - "fast_generation"
+      - "b_roll"
+    resolution:
+      width: 768
+      height: 512
+    fps: 24
+    vram_required_gb: 12
+    
+  text2video_zero:
+    enabled: true
+    backend: "diffusers"
+    model_id: "stabilityai/stable-diffusion-2-1"
+    default_steps: 30
+    default_guidance: 7.5
+    max_frames: 24
+    strengths:
+      - "image_to_video"
+      - "logo_animation"
+      - "diagram_animation"
+      - "still_to_motion"
+    resolution:
+      width: 512
+      height: 512
+    fps: 8
+    vram_required_gb: 8
+
+# Model selection weights for auto-routing
+routing:
+  weights:
+    cinematic_realism: 
+      mochi_1: 0.9
+      cogvideox: 0.6
+      hunyuan: 0.4
+      ltx_video: 0.3
+      text2video_zero: 0.1
+    continuous_motion:
+      mochi_1: 0.5
+      cogvideox: 0.9
+      hunyuan: 0.6
+      ltx_video: 0.4
+      text2video_zero: 0.2
+    stylized_artistic:
+      mochi_1: 0.4
+      cogvideox: 0.5
+      hunyuan: 0.9
+      ltx_video: 0.3
+      text2video_zero: 0.3
+    ui_motion_graphics:
+      mochi_1: 0.2
+      cogvideox: 0.3
+      hunyuan: 0.8
+      ltx_video: 0.4
+      text2video_zero: 0.6
+    quick_filler:
+      mochi_1: 0.3
+      cogvideox: 0.4
+      hunyuan: 0.3
+      ltx_video: 0.9
+      text2video_zero: 0.5
+    image_based:
+      mochi_1: 0.1
+      cogvideox: 0.2
+      hunyuan: 0.3
+      ltx_video: 0.4
+      text2video_zero: 0.95
+  
+  # Fallback order if primary model fails
+  fallback_order:
+    - ltx_video
+    - cogvideox
+    - mochi_1
+    - hunyuan
+    - text2video_zero
+
+prompt_engineering:
+  # Global style tokens applied to all prompts
+  global_style: ""
+  
+  # Negative prompts per model
+  negative_prompts:
+    default: "blurry, low quality, distorted, deformed, ugly, bad anatomy, watermark, text, logo"
+    mochi_1: "blurry, low quality, distorted, deformed, ugly, bad anatomy, watermark, text, logo, static, no motion"
+    cogvideox: "blurry, low quality, distorted, deformed, watermark, text, choppy motion, flickering"
+    hunyuan: "blurry, low quality, realistic, photorealistic, watermark, text"
+    ltx_video: "blurry, low quality, distorted, watermark, text, logo"
+    text2video_zero: "blurry, low quality, distorted, deformed, watermark, text"
+  
+  # Camera motion vocabulary
+  camera_motions:
+    static: "static camera, locked off shot"
+    pan_left: "smooth camera pan to the left"
+    pan_right: "smooth camera pan to the right"
+    tilt_up: "camera tilts upward"
+    tilt_down: "camera tilts downward"
+    dolly_in: "camera dollies in, moving closer"
+    dolly_out: "camera dollies out, pulling back"
+    zoom_in: "slow zoom in"
+    zoom_out: "slow zoom out"
+    tracking: "camera tracks the subject"
+    crane_up: "crane shot moving upward"
+    crane_down: "crane shot moving downward"
+    handheld: "handheld camera, slight movement"
+    steadicam: "smooth steadicam shot"
+    orbit: "camera orbits around subject"
+    
+  # Lighting vocabulary
+  lighting_styles:
+    natural: "natural lighting"
+    golden_hour: "golden hour lighting, warm tones"
+    blue_hour: "blue hour lighting, cool tones"
+    dramatic: "dramatic lighting, high contrast"
+    soft: "soft diffused lighting"
+    hard: "hard lighting, sharp shadows"
+    rim: "rim lighting, backlit"
+    neon: "neon lighting, cyberpunk aesthetic"
+    studio: "studio lighting setup"
+    low_key: "low key lighting, dark mood"
+    high_key: "high key lighting, bright and airy"
+
+consistency:
+  # Enable seed reuse for visual consistency
+  reuse_seeds: true
+  
+  # Reference frame settings
+  reference_frames:
+    enabled: true
+    extraction_method: "last_frame"  # first_frame, last_frame, keyframe
+    blend_strength: 0.7
+    
+  # Character consistency
+  character_consistency:
+    enabled: true
+    use_ip_adapter: true
+    face_id_strength: 0.8
+    
+  # Style consistency
+  style_consistency:
+    enabled: true
+    use_style_reference: true
+    style_strength: 0.6
+
+post_processing:
+  # Upscaling
+  upscale:
+    enabled: false
+    method: "realesrgan"  # realesrgan, topaz, none
+    scale_factor: 2
+    
+  # Frame interpolation
+  interpolation:
+    enabled: true
+    method: "rife"  # rife, film, none
+    target_fps: 24
+    
+  # Color correction
+  color_correction:
+    enabled: true
+    method: "histogram_matching"  # histogram_matching, lut, none
+    reference: "first_clip"
+    
+  # Denoising
+  denoise:
+    enabled: false
+    strength: 0.3
+    
+  # Stabilization
+  stabilize:
+    enabled: false
+    smoothing: 10
+
+generation:
+  batch_size: 1
+  max_retries: 3
+  retry_delay_seconds: 5
+  save_intermediate: true
+  cleanup_temp: false
+  
+  # Memory management
+  memory:
+    offload_to_cpu: true
+    enable_attention_slicing: true
+    enable_vae_slicing: true
+    enable_model_cpu_offload: true
+    sequential_cpu_offload: false

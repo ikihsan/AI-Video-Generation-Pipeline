@@ -1,0 +1,35 @@
+# Video Pipeline - Requirements
+# Production-grade AI video generation pipeline
+
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+Pillow>=10.0.0
+PyYAML>=6.0
+
+# Diffusers and transformers for AI models
+diffusers>=0.25.0
+transformers>=4.36.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+
+# Video processing
+opencv-python>=4.8.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+
+# Memory optimization
+bitsandbytes>=0.41.0  # For model quantization
+
+# Optional: For CUDA memory management
+# xformers>=0.0.22  # Uncomment if using xformers
+
+# Utilities
+tqdm>=4.66.0
+rich>=13.0.0  # For better console output
+
+# Development (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# mypy>=1.5.0
